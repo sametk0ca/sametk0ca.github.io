@@ -1,6 +1,6 @@
 ---
 title: "Week 51 - 14/12 - 20/12"
-date: 2026-12-14
+date: 2026-12-20
 draft: false
 tags: ["Weekly Summary", "Cyber Security", "Haftalık Özet"]
 categories: ["Weekly Summary"]
@@ -11,20 +11,20 @@ ShowToc: true
 
 Bu hafta siber güvenlik dünyasında öne çıkan en kritik gelişmeler ve teknik detayları:
 
-### 1. [Microsoft 1.300'den Fazla Zafiyeti Yamaladı, Exchange Sıfırıncı Gün Açığı Konusunda Uyardı](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
-**Kategori:** `Zero-Day` | **Kaynak:** `Krebs on Security`
+### 1. [Microsoft 1.300'den Fazla Zafiyeti Kapattı, Exchange Sıfırıncı Gün (Zero-Day) Tehdidine Karşı Uyardı](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
+**Kategori:** `Zero-Day / Vulnerability` | **Kaynak:** `Krebs on Security`
 
-Microsoft, 1.300'den fazla güvenlik zafiyetini kapattığı devasa bir Patch Tuesday güncelleme paketi yayınladı. Güncellemede özellikle saldırganların e-posta okuma ve göndermelerine olanak tanıyan ve aktif olarak istismar edilen kritik bir Outlook Web Access (OWA) sıfırıncı gün (zero-day) zafiyetine dikkat çekildi.
+Microsoft, Windows ve ilişkili yazılımlardaki 1.300'ün üzerinde güvenlik zafiyetini kapatmak için tarihinin en büyük Patch Tuesday güncellemelerinden birini yayınladı. Güncelleme paketi, saldırganların Outlook Web Access üzerinden yetkisiz e-posta okumasına ve göndermesine olanak tanıyan ve aktif olarak sömürülen kritik bir Exchange sıfırıncı gün zafiyetini de barındırıyor.
 
-### 2. [Saldırganlar ASP.NET Anahtarlarının Peşine Düşerken NemesIIS İstismarı Artıyor](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
-**Kategori:** `Vulnerability` | **Kaynak:** `Dark Reading`
+### 2. [Cisco ve Barracuda Uç Nokta Cihazlarındaki Azami Kritiklikteki Zafiyetler Saldırı Altında](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)
+**Kategori:** `Vulnerability / Edge Security` | **Kaynak:** `Dark Reading`
 
-Microsoft Internet Information Services (IIS) sunucularını hedef alan kritik NemesIIS zafiyetinin aktif istismarı binlerce saldırı ile tepe noktasına ulaştı. Saldırganların ASP.NET Machine Key'lerini ele geçirmek için yürüttüğü bu kampanyada, sistemlere yalnızca yama uygulamanın tehdidi tamamen engellemek için yeterli olmayabileceği vurgulanıyor.
+Saldırganlar, kurumların çevre güvenliğinde kritik rol oynayan Cisco ve Barracuda uç nokta (edge) cihazlarındaki azami kritiklik seviyesindeki güvenlik zafiyetlerini aktif olarak sömürmektedir. CISA'nın Bilinen Sömürülen Zafiyetler (KEV) kataloğuna eklenen bu zafiyetler, ağ sınırlarının ihlal edilmesini önlemek adına acil yama veya cihaz değişimi gerektirmektedir.
 
-### 3. [Yasa Yapıcılar Kimlik Doğrulama Şirketlerinin Veri Güvenliğini Soruşturuyor](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
-**Kategori:** `Data Breach` | **Kaynak:** `Krebs on Security`
+### 3. [OpenAI Codex ve Claude Code GitHub Başlıklarındaki Sahte Çözümler Zararlı Yazılım Yayıyor](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+**Kategori:** `Malware / Supply Chain` | **Kaynak:** `BleepingComputer`
 
-IDScan.net üzerinde gerçekleşen ve 153 milyondan fazla sürücü belgesi taramasının sızdırıldığı devasa veri ihlalinin ardından ABD Kongresi kimlik doğrulama firmalarını denetim altına aldı. Olay, üçüncü taraf kimlik doğrulama altyapılarında tutulan hassas PII (Kişisel Tanımlanabilir Bilgi) verilerinin korunmasına dair kritik zafiyetleri ortaya çıkardı.
+Tehdit aktörleri, OpenAI Codex ve Anthropic Claude Code gibi popüler projelerin GitHub hata bildirimlerine özel olarak tasarlanmış sahte çözüm yanıtları ekleyerek geliştiricileri hedef alıyor. Kullanıcıların kandırılarak çalıştırdığı zararlı PowerShell komutları, geliştirici sistemlerine zararlı yazılım bulaştırıyor ve tedarik zinciri riski oluşturuyor.
 
 ---
 
@@ -33,17 +33,17 @@ IDScan.net üzerinde gerçekleşen ve 153 milyondan fazla sürücü belgesi tara
 The most critical cybersecurity developments and technical insights of the week:
 
 ### 1. [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
-**Category:** `Zero-Day` | **Source:** `Krebs on Security`
+**Category:** `Zero-Day / Vulnerability` | **Source:** `Krebs on Security`
 
-Microsoft released a massive Patch Tuesday update addressing over 1,300 vulnerabilities across Windows and associated software. The release highlights an actively exploited zero-day vulnerability in Outlook Web Access (OWA) that allows threat actors to read and exfiltrate sensitive emails.
+Microsoft released its second-largest Patch Tuesday update, addressing over 1,300 security vulnerabilities across Windows and related software. The release highlights an actively exploited zero-day flaw in Outlook Web Access that allows unauthorized attackers to read or send email messages.
 
-### 2. [NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
-**Category:** `Vulnerability` | **Source:** `Dark Reading`
+### 2. [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)
+**Category:** `Vulnerability / Edge Security` | **Source:** `Dark Reading`
 
-Active exploitation of the critical NemesIIS vulnerability affecting Microsoft IIS servers has surged as threat actors hunt for ASP.NET Machine Keys in thousands of automated attacks. Security researchers warn that simply applying patches might not be sufficient to remediate compromised environments.
+Threat actors are actively exploiting maximum-severity flaws in Cisco and Barracuda edge appliances, which have now been added to CISA's Known Exploited Vulnerabilities catalog. Security experts urge organizations to immediately patch or replace affected devices to prevent deep network perimeter breaches.
 
-### 3. [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
-**Category:** `Data Breach` | **Source:** `Krebs on Security`
+### 3. [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
+**Category:** `Malware / Supply Chain` | **Source:** `BleepingComputer`
 
-Following a massive data breach at IDScan.net that exposed digital scans of over 153 million driver's licenses, lawmakers launched an investigation into third-party identity verification providers. The incident underscores critical security and privacy risks associated with centralized storage of sensitive PII data.
+Threat actors are targeting developers by placing tailored fake fixes in GitHub issue comments for high-profile projects like OpenAI Codex and Claude Code. Tricked users execute malicious PowerShell commands that install malware onto their development systems, posing a supply-chain threat.
 
