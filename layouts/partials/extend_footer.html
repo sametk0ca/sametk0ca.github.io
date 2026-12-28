@@ -235,3 +235,17 @@
   })();
 </script>
 {{- end -}}
+
+{{- if not hugo.IsServer }}
+<!-- Cloudflare Web Analytics -->
+<script>
+  if (!localStorage.getItem('no_track')) {
+    const cfBeacon = document.createElement('script');
+    cfBeacon.type = 'module';
+    cfBeacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    cfBeacon.setAttribute('data-cf-beacon', '{"token": "43039c043d424f7fa6b82a7776cda97d"}');
+    document.body.appendChild(cfBeacon);
+  }
+</script>
+<!-- End Cloudflare Web Analytics -->
+{{- end }}
